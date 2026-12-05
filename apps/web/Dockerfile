@@ -1,5 +1,5 @@
 # Build with the same Node version the repo targets.
-FROM node:24.21.0-alpine3.24@sha256:be80f76cf40ec8e42b9bec49f60a55e0660f30af58d3e5a25530785b30ea67e2 AS build
+FROM node:24.23.0-alpine3.24@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c AS build
 WORKDIR /app
 
 # Copy the manifests first so installs stay cached until dependencies change.
